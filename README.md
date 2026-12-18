@@ -9,7 +9,11 @@ This repository was created from the Wiremann native plugin template. It uses
 the template's standalone release workflow and a Git dependency on
 `wiremann-plugin-api`. The workflow builds against the selected stable
 Wiremann release's API revision and publishes target-specific plugin archives
-with ABI metadata and SHA-256 checksums.
+with ABI metadata and SHA-256 checksums. After the release assets are published,
+the workflow updates `wiremann/plugin-registry/catalog.json` automatically.
+This repository needs a `PLUGIN_REGISTRY_TOKEN` Actions secret: a fine-grained
+personal access token with **Contents: Read and write** access to
+`wiremann/plugin-registry`.
 
 The plugin is trusted native code running in the Wiremann process; it is not
 sandboxed. Configure the token in Wiremann's plugin manager using **Manage
