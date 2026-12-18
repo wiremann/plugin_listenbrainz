@@ -1,0 +1,12 @@
+id = "org.wiremann.listenbrainz"
+name = "ListenBrainz"
+version = "1.0.0"
+author = "Wiremann"
+description = "Scrobble listening activity to ListenBrainz."
+icon = "icon.png"
+action_label = "Manage authentication"
+api_version = 1
+abi_revision = __ABI_REVISION__
+target = "__TARGET__"
+library = "lib/libwiremann_listenbrainz_plugin.__EXTENSION__"
+events = ["track_changed", "playback_state_changed", "playback_progress"]
